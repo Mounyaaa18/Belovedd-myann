@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffffff,#f7f2ff,#ece1ff,#dcc8ff);
+    position:relative;
+}
+
+/* Floating Hearts */
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    font-size:28px;
+    color:#c79cff;
+    animation:float 12s linear infinite;
+    opacity:.7;
+}
+
+.heart:nth-child(1){left:8%;animation-duration:9s;}
+.heart:nth-child(2){left:22%;animation-duration:11s;}
+.heart:nth-child(3){left:40%;animation-duration:10s;}
+.heart:nth-child(4){left:58%;animation-duration:12s;}
+.heart:nth-child(5){left:76%;animation-duration:8s;}
+.heart:nth-child(6){left:92%;animation-duration:13s;}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:0;
+    }
+
+    20%{
+        opacity:.8;
+    }
+
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Main Card */
+
+.card{
+    width:90%;
+    max-width:700px;
+    padding:60px 45px;
+    text-align:center;
+
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(12px);
+
+    border-radius:30px;
+
+    box-shadow:0 15px 40px rgba(124,82,186,.18);
+
+    animation:fade 1.5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Heading */
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:75px;
+    color:#7a4dbb;
+    margin-bottom:15px;
+}
+
+/* Text */
+
+p{
+    font-size:22px;
+    color:#5c4b7d;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+/* Button */
+
+button{
+
+    padding:16px 45px;
+    border:none;
+    border-radius:50px;
+
+    background:#9c6cff;
+    color:white;
+
+    font-size:20px;
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#8454ef;
+    transform:scale(1.05);
+
+}
+
+.sparkle{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="heart">💜</div>
+<div class="heart">🤍</div>
+<div class="heart">💜</div>
+<div class="heart">🤍</div>
+<div class="heart">💜</div>
+<div class="heart">🤍</div>
+
+<div class="card">
+
+<div class="sparkle">✨ 💜 ✨</div>
+
+<h1>My Babbyy is<br>21 Now!</h1>
+
+<p>
+I made something special just for you.<br>
+Every click from here holds a little piece of my heart.
+</p>
+
+<button onclick="window.location.href='hug.html'">
+Come Here ❤️
+</button>
+
+</div>
+
+</body>
+</html>

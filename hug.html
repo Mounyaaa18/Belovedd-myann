@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Hug For You 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffffff,#f7f2ff,#ece1ff,#dcc8ff);
+    position:relative;
+}
+
+/* Floating Hearts */
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    font-size:28px;
+    color:#c79cff;
+    animation:float 12s linear infinite;
+    opacity:.7;
+}
+
+.heart:nth-child(1){left:8%;animation-duration:9s;}
+.heart:nth-child(2){left:22%;animation-duration:11s;}
+.heart:nth-child(3){left:40%;animation-duration:10s;}
+.heart:nth-child(4){left:58%;animation-duration:12s;}
+.heart:nth-child(5){left:76%;animation-duration:8s;}
+.heart:nth-child(6){left:92%;animation-duration:13s;}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:0;
+    }
+
+    20%{
+        opacity:.8;
+    }
+
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Card */
+
+.card{
+    width:90%;
+    max-width:720px;
+    background:rgba(255,255,255,.78);
+    backdrop-filter:blur(12px);
+    padding:45px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(124,82,186,.18);
+    animation:fade 1.5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Image */
+
+img{
+    width:100%;
+    max-width:380px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    margin-bottom:25px;
+}
+
+/* Heading */
+
+h1{
+    font-family:'Great Vibes',cursive;
+    color:#7a4dbb;
+    font-size:65px;
+    margin-bottom:15px;
+}
+
+/* Text */
+
+p{
+    color:#5c4b7d;
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+/* Button */
+
+button{
+    padding:16px 45px;
+    border:none;
+    border-radius:50px;
+    background:#9c6cff;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:#8454ef;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="heart">💜</div>
+<div class="heart">🤍</div>
+<div class="heart">💜</div>
+<div class="heart">🤍</div>
+<div class="heart">💜</div>
+<div class="heart">🤍</div>
+<div class="card">
+
+
+
+<img src="https://img.freepik.com/premium-vector/romantic-couple-holding-hands_53876-476254.jpg" alt="Hug">
+<h1><p>
+
+
+
+<br><br>
+Happpiesttt Birthdayyyy Villannnn!!!🤍
+</p></h1> ❤️</h1>
+<button onclick="window.location.href='start.html'">
+Come in❤️
+</button>
+</div>
+</body>
+</html>
